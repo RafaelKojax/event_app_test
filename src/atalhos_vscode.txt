@@ -1,0 +1,30 @@
+Windows: Ctrl + ; (ou Ctrl + / dependendo do layout do seu teclado).
+Dica: Você não precisa selecionar a linha inteira; basta colocar o cursor em qualquer lugar da 
+linha e apertar o atalho. Se selecionar várias linhas, ele comentará todas de uma vez.
+
+2. Edição e Movimentação (Essenciais)
+Esses atalhos evitam que você precise usar o mouse para tarefas repetitivas:
+Ação,Atalho (Windows),Descrição
+Mover linha,Alt + ↑ ou ↓,Move a linha atual para cima ou para baixo.
+Duplicar linha,Shift + Alt + ↑ ou ↓,Copia a linha atual para cima ou para baixo.
+Seleção múltipla,Ctrl + D,Seleciona a próxima ocorrência da palavra atual (ótimo para renomear variáveis).
+Múltiplos cursores,Alt + Clique,Permite escrever em vários lugares ao mesmo tempo.
+Apagar linha,Ctrl + Shift + K,Remove a linha inteira onde o cursor está.
+
+3. Navegação de Arquivos
+Em projetos React, você terá muitos arquivos (App.tsx, main.tsx, componentes, etc.). 
+Use estes atalhos para não se perder:
+Ctrl + P: Abre a busca rápida. Digite o nome do arquivo e dê Enter para abrir.
+Ctrl + B: Mostra ou esconde a barra lateral (ganha espaço de tela).
+Ctrl + Shift + F: Busca global por um texto em todos os arquivos do projeto.
+Alt + ← ou →: Volta ou avança para o último lugar onde você estava editando.
+
+4. Terminal e Execução
+Como você está usando o Vite, o terminal é seu melhor amigo:
+Ctrl + ' (crase): Abre/fecha o terminal integrado.
+Ctrl + Shift + 5: Divide o terminal em dois (útil para deixar o servidor rodando em um lado e 
+instalar pacotes no outro).
+
+5. Formatação Automática
+Para deixar seu código React limpo e organizado (importante no padrão de projetos do Infnet):
+Shift + Alt + F: Formata todo o documento de acordo com as regras do Prettier/ESLint.

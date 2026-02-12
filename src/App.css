@@ -1,0 +1,61 @@
+/* 1. O fundo (A fumaça) */
+.ovarlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85); /* Preto bem escuro e transparente */
+  display: flex;
+  justify-content: center; /* Centraliza horizontamente */
+  align-items: center; /* Centraliza verticalmente */
+  z-index: 999; /* Fica por cima de tudo */
+  /*backdrop-filter: blur(4px); /* (opcional) Desloca o fundo atrás */
+}
+
+/* 2. A janela do Alerta*/
+.alerta-customizado {
+  background-color: #242424; /* Cinza chumbo */
+  padding: 40px;
+  border: 2px solid #646cff; /* Borda roxa do Vite */
+  border-radius: 16px;
+  /*text-align: center;*/
+  box-shadow: 0 0 50px rgba(100, 108, 255, 0.4); /* Sombra roxa brilhante */
+  /* Aqui entra a animação que vamos criar a seguir */
+  animation: surgir 0.5s ease-out;
+}
+
+/* 3. O texto Gigante */
+.texto-gigante {
+  font-size: 4rem;  /* Letras enormes */
+  color: #ff4081; /* Rosa vibrante */
+  font-weight: bold;
+  margin: 20px 0; /* Espaço embaixo ao texto */
+}
+
+/* 4. Estilo básico para o container principal (para o botão não ficar no canto) */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width:100vw;
+  text-align: center;
+
+}
+
+.clicavel {
+  cursor: pointer;
+}
+
+.clicavel:hover {
+  /*color: yellow;*/
+  opacity: 0.1; /* Efeito visual ao passar o mouse */
+}
+
+/* Animação */
+@keyframes surgir {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity:1; transform: scale(1); }
+}
